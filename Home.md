@@ -10,6 +10,12 @@
 | [OsmSharp](http://www.osmsharp.com/) | [GitHub](https://github.com/OsmSharp) | [OSM](https://wiki.openstreetmap.org/wiki/OsmSharp) | vector | C# | ? | GPL | Aug 2015 | ★★ |
 | mapsforge | [GitHub](https://github.com/mapsforge/mapsforge) | [OSM](https://wiki.openstreetmap.org/wiki/Mapsforge) | vector | Java | ? | LGPL | Aug 2015 | ★★ |
 
-**Find out more:**
+# Tasks
+- [ ] Create a template Qt HTTP server easily reusable with each renderer
+- [ ] Add a table showing time needed to render one tile for each Renderer/Input format couple
+- [ ] Add an input formats (Shapefile, OSM XML, OSM XML Protobug, Spatialite, …) column to renderers table
+- [ ] Tests Android performances and app size
+
+# Find out more:
 * [OSM Wiki - Frameworks](https://wiki.openstreetmap.org/wiki/Frameworks)
 * [OSM Wiki - Rendering](https://wiki.openstreetmap.org/wiki/Rendering)
