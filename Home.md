@@ -12,6 +12,7 @@
 
 # Tasks
 - [ ] Create a template Qt HTTP server easily reusable with each renderer
+- [ ] [Implement nicer MapServer style](https://github.com/mapserver/mapserver/wiki/Rendering-OSM-data-on-Ubuntu-12.04#using-the-official-release-from-github)
 - [ ] Add a table showing time needed to render one tile for each Renderer/Input format couple
 - [ ] Add an input formats (Shapefile, OSM XML, OSM XML Protobug, Spatialite, …) column to renderers table
 - [ ] Tests Android performances and app size
