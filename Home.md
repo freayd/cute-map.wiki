@@ -19,5 +19,6 @@
 # Useful links
 * [OSM Wiki - Frameworks](https://wiki.openstreetmap.org/wiki/Frameworks)
 * [OSM Wiki - Rendering](https://wiki.openstreetmap.org/wiki/Rendering)
+* [MapServer C tile server](https://github.com/mapserver/mapserver/blob/rel-7-0-0/mapserv.c) - Make a basic QProcess before calling directly C functions
 * [MapServer styles](https://github.com/mapserver/mapserver/wiki/Rendering-OSM-data-on-Ubuntu-12.04#using-the-official-release-from-github)
 * [Mapnik C++ tile server](http://forum.openstreetmap.org/viewtopic.php?id=26573)
