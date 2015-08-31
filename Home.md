@@ -22,3 +22,4 @@
 * [MapServer C tile server](https://github.com/mapserver/mapserver/blob/rel-7-0-0/mapserv.c) - Make a basic QProcess before calling directly C functions
 * [MapServer styles](https://github.com/mapserver/mapserver/wiki/Rendering-OSM-data-on-Ubuntu-12.04#using-the-official-release-from-github)
 * [Mapnik C++ tile server](http://forum.openstreetmap.org/viewtopic.php?id=26573)
+* [Google Maps implemented in Qt Location](https://codereview.qt-project.org/#/c/82519/) - ⚠ This code can't be used because violating [Google Maps Terms of Service](https://developers.google.com/maps/terms)
